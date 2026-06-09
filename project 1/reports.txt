@@ -1,0 +1,2 @@
+[REPORT #1] | 2026-06-09 13:26 | Student: vijay | Scope: testphp.vulnweb.com | Tools: nmap | Finding: MySQL 5.0 exposed on port 3306 | Impact: exposed on port 22
+[REPORT #2] | 2026-06-09 21:28 | Student: steve roger | Scope: microsoft.com | Tools: burpsuite | Finding: port 443 | Impact: port 443 is open
